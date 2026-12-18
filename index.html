@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<title>다낭 가족여행 2027.02</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<meta name="description" content="2027. 2. 2~2. 5 다낭 가족여행 3박 4일 — 항공·숙소·정산·명단·일정·준비물 안내">
+<meta property="og:title" content="다낭 가족여행 2027.02">
+<meta property="og:description" content="2027. 2. 2(화)~2. 5(금) · 3박 4일 · 9명 (성인 7 + 소아 2)">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌴%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ground:#F6F7F9;
+    --card:#FFFFFF;
+    --fill:#F3F4F6;
+    --text:#111214;
+    --quiet:#6B7078;
+    --faint:#9AA0A8;
+    --key:#000000;
+    --on-key:#FFFFFF;
+    --green:#1A7F4B;
+    --amber:#9A6400;
+    --red:#B3261E;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ground:#101114;
+      --card:#1B1D22;
+      --fill:rgb(255 255 255 / .07);
+      --text:#F4F5F7;
+      --quiet:#B6BAC4;
+      --faint:#7E8490;
+      --key:#F4F5F7;
+      --on-key:#111214;
+      --green:#5ED69A;
+      --amber:#F0B860;
+      --red:#FF8A80;
+    }
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;background:var(--ground)}
+  body{
+    margin:0;
+    background:var(--ground);
+    color:var(--text);
+    font-family:'Pretendard Variable', Pretendard, system-ui, -apple-system, sans-serif;
+    font-size:15px;
+    line-height:1.5;
+    font-variant-numeric:tabular-nums;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+    -webkit-tap-highlight-color:transparent;
+  }
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:inherit}
+  h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+  ul,ol{list-style:none}
+  img{display:block}
+  [hidden]{display:none !important}
+
+  .wrap{
+    max-width:1000px;
+    margin:0 auto;
+    padding:calc(18px + env(safe-area-inset-top)) 16px calc(44px + env(safe-area-inset-bottom));
+  }
+
+  /* ── 머리글 ── */
+  .top{margin-bottom:14px}
+  h1{
+    font-size:26px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    line-height:1.2;
+    text-wrap:balance;
+  }
+  h1 .yr{color:var(--quiet);font-weight:700}
+  .top .sub{margin-top:6px;font-size:14px;color:var(--quiet)}
+
+  /* ── 탭 ── */
+  .layout{display:block}
+  .tabs{
+    display:flex;
+    gap:8px;
+    min-width:0;
+    overflow-x:auto;
+    margin:0 -16px 14px;
+    padding:6px 16px;
+    position:sticky;
+    top:0;
+    z-index:20;
+    background:var(--ground);
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{
+    flex:none;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    height:44px;
+    padding:0 15px;
+    border-radius:999px;
+    background:var(--fill);
+    color:var(--text);
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    white-space:nowrap;
+    transition:transform 120ms ease-out, background-color 160ms ease-out, color 160ms ease-out;
+  }
+  .tab:active{transform:scale(.97)}
+  .tab[aria-selected="true"]{background:var(--key);color:var(--on-key)}
+  .glyph{width:18px;height:18px;flex:none}
+
+  .panels{min-width:0}
+  .panel > * + *{margin-top:12px}
+
+  /* ── 카드 ── */
+  .card{background:var(--card);border-radius:20px;padding:16px 18px}
+  .h{font-size:17px;font-weight:800;letter-spacing:-0.01em;line-height:1.3}
+  .rowhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .q{font-size:13px;color:var(--quiet);font-weight:400}
+  .note{margin-top:10px;font-size:13px;line-height:1.5;color:var(--quiet)}
+
+  .state{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:13px;font-weight:600;color:var(--quiet);white-space:nowrap}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none;background:var(--quiet)}
+  .dot.green{background:var(--green)}
+  .dot.amber{background:var(--amber)}
+  .dot.red{background:var(--red)}
+
+  /* ── 히어로 (백드롭 카드) ── */
+  .hero{
+    position:relative;
+    border-radius:20px;
+    padding:22px 20px 20px;
+    overflow:hidden;
+    color:#FFFFFF;
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.055) 0 44px, rgba(4,30,70,.06) 44px 48px, rgba(0,0,0,0) 48px 114px),
+      linear-gradient(160deg, #173F94 0%, #1A5AA2 35%, #1C718F 65%, #1D7F7C 100%);
+  }
+  .hero-k{font-size:13px;font-weight:500;color:rgb(255 255 255 / .72)}
+  .hero-d{margin-top:2px;font-size:56px;font-weight:800;line-height:1.05;letter-spacing:-0.02em;color:#FFFFFF}
+  .hero-line{margin-top:10px;font-size:15px;font-weight:600;line-height:1.4}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .hero-chip{
+    display:inline-flex;align-items:center;height:30px;padding:0 12px;
+    border-radius:999px;background:rgb(255 255 255 / .14);
+    font-size:13px;font-weight:600;color:#FFFFFF;white-space:nowrap;
+  }
+
+  /* ── 경비 타일 ── */
+  .sec-h{margin:18px 2px 8px;font-size:15px;font-weight:800;letter-spacing:-0.01em}
+  .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tile{background:var(--card);border-radius:20px;padding:16px;min-width:0}
+  .tile img{width:34px;height:34px;object-fit:contain}
+  .ic{display:block;flex:none}
+  .tile svg.ic{width:34px;height:34px}
+  .tile-k{margin-top:10px;font-size:13px;color:var(--quiet);font-weight:500}
+  .tile-v{margin-top:2px;font-size:clamp(17px, 5.2vw, 22px);font-weight:800;letter-spacing:-0.02em;line-height:1.2;white-space:nowrap}
+  .tile-v small{font-size:.68em;font-weight:600;color:var(--quiet);margin-left:3px}
+  .tile-s{margin-top:4px;font-size:13px;color:var(--quiet);line-height:1.35}
+
+  /* ── 합계 카드 ── */
+  .t-k{font-size:13px;color:var(--quiet);font-weight:500}
+  .t-v{margin-top:2px;font-size:clamp(22px, 7.5vw, 30px);font-weight:800;letter-spacing:-0.02em;line-height:1.15;white-space:normal}
+  .t-v small{font-size:.6em;font-weight:700;color:var(--quiet);margin-left:2px}
+  .t-s{margin-top:6px;font-size:13px;color:var(--quiet);line-height:1.5}
+
+  /* ── 지금 상태 ── */
+  .status{margin-top:6px}
+  .status li{display:flex;align-items:flex-start;gap:10px;padding:10px 0;font-size:15px;line-height:1.4;min-height:44px}
+  .status .dot{margin-top:7px}
+  .status b{font-weight:700}
+  .status .sq{display:block;margin-top:2px;font-size:13px;color:var(--quiet);font-weight:400}
+
+  /* ── 항공 ── */
+  .grid2{display:grid;gap:12px}
+  .flight .fhead{display:flex;align-items:center;gap:8px}
+  .pic{width:28px;height:28px;object-fit:contain;flex:none}
+  .pic.lg{width:36px;height:36px}
+  .fflag{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;background:var(--fill);font-size:12px;font-weight:700}
+  .fdate{font-size:14px;color:var(--quiet);font-weight:500}
+  .fno{margin-left:auto;font-size:14px;font-weight:700;color:var(--quiet)}
+  .froute{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin-top:14px}
+  .ftime{font-size:30px;font-weight:800;letter-spacing:-0.02em;line-height:1.1}
+  .fcity{margin-top:2px;font-size:13px;color:var(--quiet)}
+  .fcol.arr{text-align:right}
+  .fmid{text-align:center;font-size:12px;color:var(--quiet);line-height:1.45;white-space:nowrap}
+  .fmid b{display:block;font-weight:700;color:var(--text)}
+  .fnote{margin-top:12px;font-size:12px;color:var(--quiet)}
+
+  .kv{margin-top:6px}
+  .kv > div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;min-height:40px}
+  .kv dt{font-size:14px;color:var(--quiet);flex:none}
+  .kv dd{font-size:15px;font-weight:600;text-align:right}
+
+  /* ── 좌석 배치도 ── */
+  .seatmap{margin-top:14px}
+  .smrow{display:flex;align-items:stretch;gap:8px}
+  .smrow + .smrow{margin-top:6px}
+  .smlbl{flex:none;width:32px;display:flex;align-items:center;font-size:12px;font-weight:600;color:var(--quiet)}
+  .smgrid{flex:1;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 6px minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) 6px minmax(0,1fr) minmax(0,1fr);gap:3px}
+  .seat{background:var(--fill);border-radius:8px;padding:5px 0 4px;text-align:center;min-width:0}
+  .seat .sc{display:block;font-size:10px;line-height:1.25;color:var(--quiet);font-weight:600}
+  .seat .sn{display:block;font-size:clamp(10px, 2.9vw, 13px);line-height:1.3;font-weight:700;letter-spacing:-0.04em;white-space:nowrap}
+  .seat.empty{background:transparent}
+  .seat.empty .sc,.seat.empty .sn{color:var(--faint)}
+  .seat.blank{background:transparent}
+  .aisle{display:block}
+
+  /* ── 정산 ── */
+  .fams{margin-top:12px}
+  .fam{background:var(--fill);border-radius:12px;padding:14px 16px}
+  .fam + .fam{margin-top:8px}
+  .fam-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .fam-h b{font-size:15px;font-weight:800}
+  .fam-h span{font-size:13px;color:var(--quiet)}
+  .fam-m{margin-top:2px;font-size:13px;color:var(--quiet)}
+  .fam-a{margin-top:6px;font-size:26px;font-weight:800;letter-spacing:-0.02em;line-height:1.15}
+  .fam-a small{font-size:.6em;font-weight:700;color:var(--quiet);margin-left:2px}
+
+  .calc{background:var(--fill);border-radius:12px;padding:12px 14px;margin-top:8px}
+  .calc-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .calc-h b{font-size:15px;font-weight:800}
+  .calc-a{font-size:16px;font-weight:800}
+  .calc-l{margin-top:2px;font-size:13px;color:var(--quiet);line-height:1.5}
+
+  /* ── 탑승자 명단 ── */
+  .rgroup + .rgroup{margin-top:14px}
+  .rgh{display:flex;align-items:baseline;gap:8px;margin:12px 0 2px}
+  .rgh b{font-size:15px;font-weight:800}
+  .rgh span{font-size:13px;color:var(--quiet)}
+  .person{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:7px 0}
+  .pm{min-width:0}
+  .pko{display:block;font-size:16px;font-weight:700;line-height:1.3}
+  .pen{display:block;margin-top:1px;font-family:'JetBrains Mono', ui-monospace, monospace;font-size:12.5px;letter-spacing:.01em;color:var(--quiet)}
+  .px{display:flex;align-items:center;gap:10px;flex:none}
+  .tag{display:inline-flex;align-items:center;gap:5px;height:24px;padding:0 9px;border-radius:999px;background:var(--fill);font-size:12px;font-weight:600;white-space:nowrap}
+  .tag .dot{width:6px;height:6px}
+  .pseat{font-size:13px;font-weight:700;color:var(--quiet);min-width:30px;text-align:right}
+
+  /* ── 숙소·투어·일정 ── */
+  .pcard{display:flex;align-items:center;gap:12px;margin-top:12px}
+  .big{font-size:19px;font-weight:800;letter-spacing:-0.02em;line-height:1.25}
+  .sub2{margin-top:2px;font-size:13px;color:var(--quiet);line-height:1.4}
+  .meta{margin-top:10px;font-size:14px;line-height:1.45}
+  .opt{background:var(--fill);border-radius:12px;padding:12px 14px;margin-top:8px}
+  .opt-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .opt-h b{font-size:14px;font-weight:700}
+  .opt-a{font-size:14px;font-weight:800;white-space:nowrap}
+  .opt-s{margin-top:3px;font-size:13px;color:var(--quiet);line-height:1.45}
+
+  .days{margin-top:8px}
+  .day{padding:9px 0}
+  .dnum{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:999px;background:var(--fill);font-size:12px;font-weight:700;color:var(--text)}
+  .day-t{margin-top:6px;font-size:15px;font-weight:700;line-height:1.4}
+  .day-s{margin-top:1px;font-size:13px;color:var(--quiet);line-height:1.45}
+
+  /* ── 체크리스트 ── */
+  .count{font-size:14px;font-weight:700;color:var(--quiet);white-space:nowrap}
+  .checklist{margin-top:6px}
+  .chk{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:8px 2px;transition:transform 120ms ease-out}
+  .chk:active{transform:scale(.98)}
+  .box{
+    width:26px;height:26px;flex:none;border-radius:8px;
+    border:1.5px solid var(--quiet);
+    display:grid;place-items:center;
+    transition:background-color 140ms ease-out, border-color 140ms ease-out;
+  }
+  .box .glyph{width:16px;height:16px;color:var(--on-key);opacity:0;transform:scale(.6);transition:opacity 140ms ease-out, transform 140ms ease-out}
+  .chk[aria-pressed="true"] .box{background:var(--key);border-color:var(--key)}
+  .chk[aria-pressed="true"] .box .glyph{opacity:1;transform:scale(1)}
+  .chk-body{min-width:0}
+  .chk-t{display:block;font-size:15px;font-weight:600;line-height:1.35}
+  .chk-s{display:block;margin-top:1px;font-size:13px;color:var(--quiet);line-height:1.4}
+  .chk[aria-pressed="true"] .chk-t{color:var(--quiet);text-decoration:line-through;text-decoration-color:var(--faint)}
+
+  /* ── 바닥글 ── */
+  .foot{margin-top:22px;padding:0 2px;font-size:12px;line-height:1.6;color:var(--quiet);text-align:center}
+
+  /* ── 넓은 화면 ── */
+  @media (min-width: 620px){
+    .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .grid2{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  }
+  @media (min-width: 860px){
+    .wrap{padding-left:24px;padding-right:24px}
+    h1{font-size:30px}
+    .layout{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:start}
+    .tabs{
+      position:sticky;top:24px;
+      flex-direction:column;align-items:stretch;
+      overflow:visible;
+      margin:0;padding:0;background:transparent;
+    }
+    .tab{width:100%;justify-content:flex-start;height:48px;padding:0 16px}
+    .hero{padding:28px 26px 26px}
+    .hero-d{font-size:68px}
+    .card{padding:20px 22px}
+    .fam-a{font-size:30px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;animation:none !important}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="glyph-grid" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="3" width="5.5" height="5.5" rx="1.2"/><rect x="11.5" y="3" width="5.5" height="5.5" rx="1.2"/><rect x="3" y="11.5" width="5.5" height="5.5" rx="1.2"/><rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.2"/></symbol>
+<symbol id="glyph-plane" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 10.5 L17.5 4 L13.5 16 L10.5 11.5 L2.5 10.5 Z"/></symbol>
+<symbol id="glyph-wallet" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="15" height="11" rx="2.2"/><path d="M13 10h4.5"/><circle cx="13.2" cy="10" r="0.6" fill="currentColor"/></symbol>
+<symbol id="glyph-user" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="6.5" r="3"/><path d="M4 16.5c1.2-3 3.5-4.3 6-4.3s4.8 1.3 6 4.3"/></symbol>
+<symbol id="glyph-calendar" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="4.5" width="14" height="12" rx="2.2"/><path d="M3 8.5h14M7 2.8v3M13 2.8v3"/></symbol>
+<symbol id="glyph-check-circle" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M6.6 10.2l2.4 2.4 4.4-5"/></symbol>
+<symbol id="glyph-check" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5l3.6 3.6 7.4-8.2"/></symbol>
+</svg>
+<div class="wrap">
+
+  <header class="top">
+    <h1>다낭 가족여행 <span class="yr">2027.02</span></h1>
+    <p class="sub">2027. 2. 2(화) ~ 2. 5(금) · 3박 4일 · 9명 (성인 7 + 소아 2)</p>
+  </header>
+
+  <div class="layout">
+    <nav class="tabs" role="tablist" aria-label="다낭 가족여행 정보">
+      <button type="button" class="tab" role="tab" id="tab-home" data-tab="home" aria-controls="panel-home" aria-selected="true"><svg class="glyph" aria-hidden="true"><use href="#glyph-grid"></use></svg>요약</button>
+      <button type="button" class="tab" role="tab" id="tab-flight" data-tab="flight" aria-controls="panel-flight" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#glyph-plane"></use></svg>항공</button>
+      <button type="button" class="tab" role="tab" id="tab-settle" data-tab="settle" aria-controls="panel-settle" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#glyph-wallet"></use></svg>정산</button>
+      <button type="button" class="tab" role="tab" id="tab-roster" data-tab="roster" aria-controls="panel-roster" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#glyph-user"></use></svg>명단</button>
+      <button type="button" class="tab" role="tab" id="tab-plan" data-tab="plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#glyph-calendar"></use></svg>일정</button>
+      <button type="button" class="tab" role="tab" id="tab-check" data-tab="check" aria-controls="panel-check" aria-selected="false" tabindex="-1"><svg class="glyph" aria-hidden="true"><use href="#glyph-check-circle"></use></svg>준비물</button>
+    </nav>
+
+    <div class="panels">
+
+      <!-- ══════════ 요약 ══════════ -->
+      <section class="panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+
+        <div class="hero">
+          <div class="hero-k" id="heroK">출발까지</div>
+          <div class="hero-d" id="dday">D-56</div>
+          <div class="hero-line">2027. 2. 2(화) 11:10 인천 출발 · KE457</div>
+          <div class="hero-chips">
+            <span class="hero-chip">예약번호 EGUNCG</span>
+            <span class="hero-chip">항공 발권 완료</span>
+            <span class="hero-chip">숙소 2BR 2채 확정</span>
+          </div>
+        </div>
+
+        <h2 class="sec-h">9명 경비 한눈에</h2>
+        <div class="tiles">
+          <div class="tile">
+            <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 20.5 35 7 26.5 33.5l-7.6-9.3L5 20.5Z" fill="#4C8DFF" fill-opacity=".2" stroke="#4C8DFF" stroke-width="2.2" stroke-linejoin="round"/><path d="M18.9 24.2 35 7" fill="none" stroke="#4C8DFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+            <div class="tile-k">항공</div>
+            <div class="tile-v">727.2만<small>원</small></div>
+            <div class="tile-s">발권 완료 · 9명</div>
+          </div>
+          <div class="tile">
+            <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 10v21M6 26.5h28V31" fill="none" stroke="#E0A458" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 26.5v-4.2c0-2.6-2.1-4.8-4.6-4.8H19.5v9" fill="#E0A458" fill-opacity=".18" stroke="#E0A458" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12.2" cy="20.3" r="3" fill="#E0A458" fill-opacity=".18" stroke="#E0A458" stroke-width="2.2"/></svg>
+            <div class="tile-k">숙소</div>
+            <div class="tile-v">298.0만<small>원</small></div>
+            <div class="tile-s">하얏트 2BR 2채 확정 · 조식 5인×2실</div>
+          </div>
+          <div class="tile">
+            <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20.5 6v23.5M20.5 8 9.5 25.5h11ZM22.5 13.5l9 12h-9Z" fill="#3BB3C2" fill-opacity=".2" stroke="#3BB3C2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 29.5h28l-4.2 5H10.2Z" fill="#3BB3C2" fill-opacity=".2" stroke="#3BB3C2" stroke-width="2.2" stroke-linejoin="round"/></svg>
+            <div class="tile-k">투어</div>
+            <div class="tile-v">76.4만<small>원</small></div>
+            <div class="tile-s">호이안 단독 1회</div>
+          </div>
+          <div class="tile">
+            <svg class="ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10.5" width="28" height="20" rx="5.5" fill="#7BB662" fill-opacity=".2" stroke="#7BB662" stroke-width="2.2"/><path d="M25 21h9" stroke="#7BB662" stroke-width="2.2" stroke-linecap="round"/><circle cx="24" cy="21" r="1.8" fill="#7BB662"/></svg>
+            <div class="tile-k">현지 여비</div>
+            <div class="tile-v">225~315만<small>원</small></div>
+            <div class="tile-s">식사 · 마사지 · 이동</div>
+          </div>
+        </div>
+
+        <div class="card total">
+          <div class="t-k">9명 총 예상 경비</div>
+          <div class="t-v">약 1,326.6만 ~ 1,416.6만<small>원</small></div>
+          <div class="t-s">1인 약 147.4만 ~ 157.4만 원 · 항공·숙소 확정 · 투어·현지 여비 예상 포함</div>
+        </div>
+
+        <div class="card">
+          <h2 class="h">지금 상태</h2>
+          <ul class="status">
+            <li><span class="dot green"></span><span><b>항공권 9명 발권 완료</b><span class="sq">예약번호 EGUNCG · 가는 편 52A~H + 53A · 오는 편 39A~H + 40A</span></span></li>
+            <li><span class="dot green"></span><span><b>3가족 항공 정산 완료</b><span class="sq">총 7,271,500원 · 성인 843,300원 / 소아 684,200원</span></span></li>
+            <li><span class="dot green"></span><span><b>숙소 2베드룸 레지던스 2채 확정</b><span class="sq">하얏트 리젠시 다낭 · 조식 5인×2실 포함 · 1/30 23:59까지 무료취소</span></span></li>
+            <li><span class="dot green"></span><span><b>숙소 결제 완료 2,980,435원</b><span class="sq">1호실 1,490,137원 · 2호실 1,490,298원 · 1인 약 33.1만 원</span></span></li>
+            <li><span class="dot amber"></span><span><b>호이안 단독투어 예약 전</b><span class="sq">2일차(2. 3 수) · 보물창고 · 9명 76.4만 원</span></span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ══════════ 항공 ══════════ -->
+      <section class="panel" id="panel-flight" role="tabpanel" aria-labelledby="tab-flight" hidden>
+
+        <div class="grid2">
+          <article class="card flight">
+            <div class="fhead">
+              <svg class="pic ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 20.5 35 7 26.5 33.5l-7.6-9.3L5 20.5Z" fill="#4C8DFF" fill-opacity=".2" stroke="#4C8DFF" stroke-width="2.2" stroke-linejoin="round"/><path d="M18.9 24.2 35 7" fill="none" stroke="#4C8DFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+              <span class="fflag">가는 편</span>
+              <span class="fdate">2. 2 (화)</span>
+              <span class="fno">KE457</span>
+            </div>
+            <div class="froute">
+              <div class="fcol"><div class="ftime">11:10</div><div class="fcity">인천 ICN</div></div>
+              <div class="fmid"><b>직항</b>5시간 5분</div>
+              <div class="fcol arr"><div class="ftime">14:15</div><div class="fcity">다낭 DAD</div></div>
+            </div>
+            <p class="fnote">2027. 2. 2(화) · 현지 시각 기준</p>
+          </article>
+
+          <article class="card flight">
+            <div class="fhead">
+              <svg class="pic ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 20.5 35 7 26.5 33.5l-7.6-9.3L5 20.5Z" fill="#4C8DFF" fill-opacity=".2" stroke="#4C8DFF" stroke-width="2.2" stroke-linejoin="round"/><path d="M18.9 24.2 35 7" fill="none" stroke="#4C8DFF" stroke-width="2.2" stroke-linecap="round"/></svg>
+              <span class="fflag">오는 편</span>
+              <span class="fdate">2. 5 (금)</span>
+              <span class="fno">KE458</span>
+            </div>
+            <div class="froute">
+              <div class="fcol"><div class="ftime">15:45</div><div class="fcity">다낭 DAD</div></div>
+              <div class="fmid"><b>직항</b>4시간 20분</div>
+              <div class="fcol arr"><div class="ftime">22:05</div><div class="fcity">인천 ICN</div></div>
+            </div>
+            <p class="fnote">2027. 2. 5(금) · 현지 시각 기준</p>
+          </article>
+        </div>
+
+        <div class="card">
+          <h2 class="h">예약 정보</h2>
+          <dl class="kv">
+            <div><dt>예약번호</dt><dd>EGUNCG</dd></div>
+            <div><dt>상태</dt><dd>발권 완료 <span class="q">· 2026. 12. 18</span></dd></div>
+            <div><dt>항공사</dt><dd>대한항공 직항</dd></div>
+            <div><dt>탑승객</dt><dd>9명 <span class="q">(성인 7 · 소아 2)</span></dd></div>
+            <div><dt>무료 위탁수하물</dt><dd>23kg 1개 <span class="q">(1인)</span></dd></div>
+            <div><dt>좌석</dt><dd>가는 편 52A~H + 53A<br>오는 편 39A~H + 40A</dd></div>
+          </dl>
+        </div>
+
+        <div class="card">
+          <div class="rowhead"><h2 class="h">좌석 배치</h2><span class="q">A330-300 · 2-4-2</span></div>
+          <p class="note" style="margin:6px 0 2px;font-weight:700;color:var(--text)">가는 편 · KE457 (2. 2 화)</p>
+          <div class="seatmap" role="img" aria-label="가는 편 좌석 배치. 52열 A 서다원, B 김초원, C 서종권, D 나영애, E 정학진, F 서지영, G 정원석, H 정원희. 53열 A 서성원.">
+            <div class="smrow">
+              <span class="smlbl">52열</span>
+              <div class="smgrid">
+                <div class="seat"><span class="sc">52A</span><span class="sn">다원</span></div>
+                <div class="seat"><span class="sc">52B</span><span class="sn">초원</span></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat"><span class="sc">52C</span><span class="sn">종권</span></div>
+                <div class="seat"><span class="sc">52D</span><span class="sn">영애</span></div>
+                <div class="seat"><span class="sc">52E</span><span class="sn">학진</span></div>
+                <div class="seat"><span class="sc">52F</span><span class="sn">지영</span></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat"><span class="sc">52G</span><span class="sn">원석</span></div>
+                <div class="seat"><span class="sc">52H</span><span class="sn">원희</span></div>
+              </div>
+            </div>
+            <div class="smrow">
+              <span class="smlbl">53열</span>
+              <div class="smgrid">
+                <div class="seat"><span class="sc">53A</span><span class="sn">성원</span></div>
+                <div class="seat empty"><span class="sc">53B</span><span class="sn">—</span></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+              </div>
+            </div>
+          </div>
+          <p class="note" style="margin:14px 0 2px;font-weight:700;color:var(--text)">오는 편 · KE458 (2. 5 금)</p>
+          <div class="seatmap" role="img" aria-label="오는 편 좌석 배치. 39열 A 서다원, B 김초원, C 서종권, D 나영애, E 정학진, F 서지영, G 정원석, H 정원희. 40열 A 서성원.">
+            <div class="smrow">
+              <span class="smlbl">39열</span>
+              <div class="smgrid">
+                <div class="seat"><span class="sc">39A</span><span class="sn">다원</span></div>
+                <div class="seat"><span class="sc">39B</span><span class="sn">초원</span></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat"><span class="sc">39C</span><span class="sn">종권</span></div>
+                <div class="seat"><span class="sc">39D</span><span class="sn">영애</span></div>
+                <div class="seat"><span class="sc">39E</span><span class="sn">학진</span></div>
+                <div class="seat"><span class="sc">39F</span><span class="sn">지영</span></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat"><span class="sc">39G</span><span class="sn">원석</span></div>
+                <div class="seat"><span class="sc">39H</span><span class="sn">원희</span></div>
+              </div>
+            </div>
+            <div class="smrow">
+              <span class="smlbl">40열</span>
+              <div class="smgrid">
+                <div class="seat"><span class="sc">40A</span><span class="sn">성원</span></div>
+                <div class="seat empty"><span class="sc">40B</span><span class="sn">—</span></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+                <span class="aisle" aria-hidden="true"></span>
+                <div class="seat blank"></div>
+                <div class="seat blank"></div>
+              </div>
+            </div>
+          </div>
+          <p class="note">가는 편 52~53열 · 오는 편 39~40열로 자리 순서는 같습니다. 창가 좌석 52A · 52H · 53A (오는 편 39A · 39H · 40A) · 좌석 칸에는 이름(2글자)만 표시</p>
+        </div>
+      </section>
+
+      <!-- ══════════ 정산 ══════════ -->
+      <section class="panel" id="panel-settle" role="tabpanel" aria-labelledby="tab-settle" hidden>
+
+        <div class="card">
+          <div class="rowhead"><h2 class="h">3가족 항공권 정산</h2><span class="state"><span class="dot green"></span>발권 완료</span></div>
+          <p class="note" style="margin-top:4px">2026. 12. 18 발권 · 카드 실결제 기준 (할인쿠폰 반영)</p>
+
+          <div class="fams">
+            <div class="fam">
+              <div class="fam-h"><b>1가족</b><span>3명 · 성인 2 · 소아 1</span></div>
+              <div class="fam-m">서성원 · 김초원 · 서다원</div>
+              <div class="fam-a">2,370,800<small>원</small></div>
+            </div>
+            <div class="fam">
+              <div class="fam-h"><b>2가족</b><span>2명 · 성인 2</span></div>
+              <div class="fam-m">서종권 · 나영애</div>
+              <div class="fam-a">1,686,600<small>원</small></div>
+            </div>
+            <div class="fam">
+              <div class="fam-h"><b>3가족</b><span>4명 · 성인 3 · 소아 1</span></div>
+              <div class="fam-m">정학진 · 서지영 · 정원석 · 정원희</div>
+              <div class="fam-a">3,214,100<small>원</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card total">
+          <div class="t-k">9명 항공 합계</div>
+          <div class="t-v">7,271,500<small>원</small></div>
+          <div class="t-s">성인 7명 × 843,300원 · 소아 2명 × 684,200원</div>
+        </div>
+
+        <div class="card">
+          <h2 class="h">1인 요금 계산</h2>
+          <div class="calc">
+            <div class="calc-h"><b>성인</b><span class="calc-a">843,300원</span></div>
+            <div class="calc-l">운임 610,000 + 유류 240,400 + 세금 53,900 − 쿠폰 61,000</div>
+          </div>
+          <div class="calc">
+            <div class="calc-h"><b>소아</b><span class="calc-a">684,200원</span></div>
+            <div class="calc-l">운임 457,500 + 유류 240,400 + 세금 32,000 − 쿠폰 45,700</div>
+          </div>
+          <p class="note">정원석(만 13세)은 성인 운임으로 발권되었습니다.</p>
+        </div>
+
+        <div class="card">
+          <div class="rowhead"><h2 class="h">3가족 숙소 정산</h2><span class="state"><span class="dot green"></span>결제 완료</span></div>
+          <p class="note" style="margin-top:4px">2026. 12. 18 트립닷컴 결제 · 2베드룸 레지던스 가든뷰 × 2채 · 조식 5인×2실 포함</p>
+
+          <div class="fams">
+            <div class="fam">
+              <div class="fam-h"><b>1호실</b><span>5명 · 김초원 · 서성원 · 서다원 · 서종권 · 나영애</span></div>
+              <div class="fam-m">트립닷컴 #1400831609103788 · 토스페이 <span class="q">(트립코인 161원 할인)</span></div>
+              <div class="fam-a">1,490,137<small>원</small></div>
+            </div>
+            <div class="fam">
+              <div class="fam-h"><b>2호실</b><span>4명 · 정학진 · 서지영 · 정원석 · 정원희</span></div>
+              <div class="fam-m">트립닷컴 #1400831609166180 · 현대카드</div>
+              <div class="fam-a">1,490,298<small>원</small></div>
+            </div>
+          </div>
+
+          <div class="calc">
+            <div class="calc-h"><b>1인 정산 기준 (1/n)</b><span class="calc-a">331,159원</span></div>
+            <div class="calc-l">2,980,435 ÷ 9명 기준<br>1가족(3명) 993,477원 · 2가족(2명) 662,318원 · 3가족(4명) 1,324,640원 <span class="q">(1원 단위 차이 반영)</span></div>
+          </div>
+          <p class="note">1호실은 토스페이, 2호실은 현대카드로 결제했습니다. 1/n 기준으로 가족 간 정산하면 됩니다.</p>
+        </div>
+
+        <div class="card total">
+          <div class="t-k">항공 + 숙소 확정 합계</div>
+          <div class="t-v">10,251,935<small>원</small></div>
+          <div class="t-s">1인 약 1,139,104원 · 투어·현지 여비 제외</div>
+        </div>
+      </section>
+
+      <!-- ══════════ 명단 ══════════ -->
+      <section class="panel" id="panel-roster" role="tabpanel" aria-labelledby="tab-roster" hidden>
+
+        <div class="card">
+          <div class="rowhead"><h2 class="h">탑승자 9명</h2><span class="q">여권 영문 표기 · 성/이름</span></div>
+
+          <div class="rgroup">
+            <div class="rgh"><b>1가족</b><span>3명</span></div>
+            <ul>
+              <li class="person"><div class="pm"><span class="pko">서성원</span><span class="pen">SEO / SEONGWON</span></div><div class="px"><span class="tag">성인</span><span class="pseat">53A/40A</span></div></li>
+              <li class="person"><div class="pm"><span class="pko">김초원</span><span class="pen">KIM / CHOWON</span></div><div class="px"><span class="tag">성인</span><span class="pseat">52B/39B</span></div></li>
+              <li class="person"><div class="pm"><span class="pko">서다원</span><span class="pen">SEO / DAWON</span></div><div class="px"><span class="tag"><span class="dot amber"></span>소아</span><span class="pseat">52A/39A</span></div></li>
+            </ul>
+          </div>
+
+          <div class="rgroup">
+            <div class="rgh"><b>2가족</b><span>2명</span></div>
+            <ul>
+              <li class="person"><div class="pm"><span class="pko">서종권</span><span class="pen">SEO / JONGKUEON</span></div><div class="px"><span class="tag">성인</span><span class="pseat">52C/39C</span></div></li>
+              <li class="person"><div class="pm"><span class="pko">나영애</span><span class="pen">NA / YOUNGAE</span></div><div class="px"><span class="tag">성인</span><span class="pseat">52D/39D</span></div></li>
+            </ul>
+          </div>
+
+          <div class="rgroup">
+            <div class="rgh"><b>3가족</b><span>4명</span></div>
+            <ul>
+              <li class="person"><div class="pm"><span class="pko">정학진</span><span class="pen">JEONG / HAKJIN</span></div><div class="px"><span class="tag">성인</span><span class="pseat">52E/39E</span></div></li>
+              <li class="person"><div class="pm"><span class="pko">서지영</span><span class="pen">SEO / JIYOUNG</span></div><div class="px"><span class="tag">성인</span><span class="pseat">52F/39F</span></div></li>
+              <li class="person"><div class="pm"><span class="pko">정원석</span><span class="pen">JEONG / WONSEOK</span></div><div class="px"><span class="tag">성인</span><span class="pseat">52G/39G</span></div></li>
+              <li class="person"><div class="pm"><span class="pko">정원희</span><span class="pen">JEONG / WONHUI</span></div><div class="px"><span class="tag"><span class="dot amber"></span>소아</span><span class="pseat">52H/39H</span></div></li>
+            </ul>
+          </div>
+
+          <p class="note">성인 7명 · 소아 2명. 좌석 번호는 가는 편 / 오는 편 순서입니다. (정원석은 만 13세로 성인 운임 발권)<br>숙소 배정 — 1호실(5명): 김초원·서성원·서다원·서종권·나영애 / 2호실(4명): 정학진·서지영·정원석·정원희</p>
+        </div>
+      </section>
+
+      <!-- ══════════ 일정 ══════════ -->
+      <section class="panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="rowhead"><h2 class="h">숙소</h2><span class="state"><span class="dot green"></span>확정</span></div>
+            <div class="pcard">
+              <svg class="pic lg ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 10v21M6 26.5h28V31" fill="none" stroke="#E0A458" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 26.5v-4.2c0-2.6-2.1-4.8-4.6-4.8H19.5v9" fill="#E0A458" fill-opacity=".18" stroke="#E0A458" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12.2" cy="20.3" r="3" fill="#E0A458" fill-opacity=".18" stroke="#E0A458" stroke-width="2.2"/></svg>
+              <div>
+                <div class="big">하얏트 리젠시 다낭 리조트 앤 스파</div>
+                <div class="sub2">Hyatt Regency Danang Resort and Spa</div>
+              </div>
+            </div>
+            <div class="meta">2027. 2. 2(화) 15:00 이후 체크인 ~ 2. 5(금) 11:00 이전 체크아웃 · 3박</div>
+            <div class="opt">
+              <div class="opt-h"><b>2베드룸 레지던스 가든뷰 × 2채</b><span class="opt-a">2,980,435원</span></div>
+              <div class="opt-s">105㎡ · 침실 4개 · 욕실 4개 · 거실·주방 2개 · <b>조식 5인×2실 포함</b> (2/3·4·5) · 키즈클럽</div>
+            </div>
+            <div class="opt">
+              <div class="opt-h"><b>1호실 · 5명</b><span class="opt-a">1,490,137원</span></div>
+              <div class="opt-s">김초원 · 서성원 · 서다원 · 서종권 · 나영애<br>트립닷컴 #1400831609103788 · 토스페이</div>
+            </div>
+            <div class="opt">
+              <div class="opt-h"><b>2호실 · 4명</b><span class="opt-a">1,490,298원</span></div>
+              <div class="opt-s">정학진 · 서지영 · 정원석 · 정원희<br>트립닷컴 #1400831609166180 · 현대카드</div>
+            </div>
+            <p class="note">무료취소 <b>2027-01-30(토) 23:59 현지시각</b>까지 · 1인 평균 약 33.1만 원</p>
+          </div>
+
+          <div class="card">
+            <div class="rowhead"><h2 class="h">투어</h2><span class="state"><span class="dot amber"></span>예약 전</span></div>
+            <div class="pcard">
+              <svg class="pic lg ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20.5 6v23.5M20.5 8 9.5 25.5h11ZM22.5 13.5l9 12h-9Z" fill="#3BB3C2" fill-opacity=".2" stroke="#3BB3C2" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 29.5h28l-4.2 5H10.2Z" fill="#3BB3C2" fill-opacity=".2" stroke="#3BB3C2" stroke-width="2.2" stroke-linejoin="round"/></svg>
+              <div>
+                <div class="big">보물창고 호이안 단독투어</div>
+                <div class="sub2">호이안 전통배 + 야경 투어 · 9명 단독 · 1회</div>
+              </div>
+            </div>
+            <div class="meta">2일차(2. 3 수) 오후~저녁 · 9명 76.4만 원 (1인 약 8.5만 원)</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="h">3박 4일 일정</h2>
+          <ol class="days">
+            <li class="day">
+              <span class="dnum">Day 1 · 2. 2 (화)</span>
+              <div class="day-t">인천 11:10 → 다낭 14:15 · 하얏트 체크인</div>
+              <div class="day-s">도착 후 리조트에서 저녁, 첫날은 무리하지 않고 휴식</div>
+            </li>
+            <li class="day">
+              <span class="dnum">Day 2 · 2. 3 (수)</span>
+              <div class="day-t">보물창고 호이안 단독투어</div>
+              <div class="day-s">호이안 전통배 · 올드타운 · 야경 — 오후~저녁, 9명 단독 진행</div>
+            </li>
+            <li class="day">
+              <span class="dnum">Day 3 · 2. 4 (목)</span>
+              <div class="day-t">리조트 자유일</div>
+              <div class="day-s">인피니티풀 · 캠프 하얏트 · 마사지 · 산책 (선택: 바나힐)</div>
+            </li>
+            <li class="day">
+              <span class="dnum">Day 4 · 2. 5 (금)</span>
+              <div class="day-t">체크아웃 → 다낭 15:45 → 인천 22:05</div>
+              <div class="day-s">조식 후 체크아웃 → 다낭 공항 → KE458 편으로 귀국</div>
+            </li>
+          </ol>
+          <p class="note">일정은 예정 개요이며, 예약이 확정되면 업데이트됩니다.</p>
+        </div>
+      </section>
+
+      <!-- ══════════ 준비물 ══════════ -->
+      <section class="panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check" hidden>
+
+        <div class="card">
+          <div class="rowhead"><h2 class="h">여행 준비물</h2><span class="count" id="checkCount">0 / 12</span></div>
+          <p class="note" style="margin-top:4px">항목을 탭하면 체크가 저장돼요.</p>
+
+          <ul class="checklist" id="checklist">
+            <li><button type="button" class="chk" data-key="check:passport" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">여권 만료일 확인</span><span class="chk-s">출국일 기준 6개월 이상 — 2027. 8. 2. 이후</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:eticket" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">e-티켓 · 예약번호 확인</span><span class="chk-s">대한항공 앱 · 예약번호 EGUNCG</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:hotel" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">숙소 예약 확정</span><span class="chk-s">완료 — 하얏트 2베드룸 2채 · 무료취소 1/30 23:59까지</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:tour" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">호이안 단독투어 예약</span><span class="chk-s">보물창고 · 2일차(2. 3 수)</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:grab" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">그랩(Grab) 앱 설치</span><span class="chk-s">공항 · 시내 이동</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:exchange" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">동(VND) 환전</span><span class="chk-s">달러 → 동 · 소액권 포함</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:banahill" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">바나힐 일정 결정</span><span class="chk-s">선택 일정 · 3일차 자유일</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:esim" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">eSIM · 로밍 준비</span><span class="chk-s">현지 데이터</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:insurance" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">여행자보험 가입</span><span class="chk-s">가족 전원</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:van" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">공항 이동 밴 예약</span><span class="chk-s">9명 단독 · 다낭 공항 ↔ 하얏트</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:baggage" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">수하물 · 보조배터리 확인</span><span class="chk-s">무료 위탁 23kg 1개 · 기내 반입 규정</span></span>
+            </button></li>
+            <li><button type="button" class="chk" data-key="check:med" aria-pressed="false">
+              <span class="box"><svg class="glyph" aria-hidden="true"><use href="#glyph-check"></use></svg></span>
+              <span class="chk-body"><span class="chk-t">상비약 · 아이 간식</span><span class="chk-s">다원이 포함 상비약</span></span>
+            </button></li>
+          </ul>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="foot">
+    최종 업데이트 2026. 12. 18 · 금액은 발권·결제 시점 기준<br>
+    가족 공유용 — 개인 계좌·카드 정보는 담지 않았습니다
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── 탭 전환 ── */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  function selectTab(name, remember) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-tab') === name;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById('panel-' + t.getAttribute('data-tab'));
+      if (panel) panel.hidden = !on;
+    });
+    if (remember) { try { sessionStorage.setItem('danang2027:tab', name); } catch (e) {} }
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { selectTab(t.getAttribute('data-tab'), true); });
+    t.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = tabs[(i + 1) % tabs.length];
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      else if (e.key === 'Home') next = tabs[0];
+      else if (e.key === 'End') next = tabs[tabs.length - 1];
+      if (next) {
+        e.preventDefault();
+        next.focus();
+        selectTab(next.getAttribute('data-tab'), true);
+      }
+    });
+  });
+  var savedTab = null;
+  try { savedTab = sessionStorage.getItem('danang2027:tab'); } catch (e) {}
+  if (savedTab && document.getElementById('panel-' + savedTab)) selectTab(savedTab, false);
+
+  /* ── 출발 D-day ── */
+  var dep = new Date('2027-02-02T11:10:00+09:00').getTime();
+  var back = new Date('2027-02-05T22:05:00+09:00').getTime();
+  var now = Date.now();
+  var dday = document.getElementById('dday');
+  var heroK = document.getElementById('heroK');
+  if (dday && heroK) {
+    if (now < dep) {
+      dday.textContent = 'D-' + Math.ceil((dep - now) / 86400000);
+      heroK.textContent = '출발까지';
+    } else if (now <= back) {
+      dday.textContent = '여행 중';
+      heroK.textContent = '다낭에서';
+    } else {
+      dday.textContent = '여행 완료';
+      heroK.textContent = '2027. 2. 다낭';
+    }
+  }
+
+  /* ── 준비물 체크리스트 (항목별 localStorage 키) ── */
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.chk'));
+  var countEl = document.getElementById('checkCount');
+  function read(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function write(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function refreshCount() {
+    if (!countEl) return;
+    var n = 0;
+    boxes.forEach(function (b) { if (b.getAttribute('aria-pressed') === 'true') n++; });
+    countEl.textContent = n + ' / ' + boxes.length;
+  }
+  boxes.forEach(function (b) {
+    var key = 'danang_2027_check:' + b.getAttribute('data-key');
+    if (read(key) === '1') b.setAttribute('aria-pressed', 'true');
+    b.addEventListener('click', function () {
+      var on = b.getAttribute('aria-pressed') === 'true';
+      b.setAttribute('aria-pressed', on ? 'false' : 'true');
+      write(key, on ? '0' : '1');
+      refreshCount();
+    });
+  });
+  refreshCount();
+})();
+</script>
+</body>
+</html>
